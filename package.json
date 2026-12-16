@@ -1,0 +1,17 @@
+{
+  "name": "wa-repost",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bundle.mjs"
+  },
+  "dependencies": {
+    "baileys": "7.2.3",
+    "qrcode": "1.5.4",
+    "pino": "9.5.0"
+  }
+}
